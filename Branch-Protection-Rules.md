@@ -1,6 +1,6 @@
 # Branch Protection Rules
 
-This document describes how to configure branches to integrate into development workflow used under my5G initiative repositories.
+This document describes how to configure protected branches to integrate into development workflow used under my5G initiative repositories. These rules enforce the use of Pull Request, reviews and a succeeded CI workflow to integrate changes into protected branches. This practises mitigates the chances for inconsistent and undeployable code into protected branches, specially `master`.
 
 * [Creating rules](#rules)
 
