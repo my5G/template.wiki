@@ -11,7 +11,10 @@ This document describes the workflow for development used in projects under my5G
 
 The diagram below show the basic flow developers need to follow when implementing new features or fixing a bug, inclusing steps to manage issues, requesting reviews and merging pull requests.
 
-![Development Workflow](static/img/dev-workflow.png)
+
+
+
+![Development Workflow](https://raw.githubusercontent.com/my5G/template/main/static/img/dev-workflow.svg)
 
 ## <a href="#issues"> </a> Managing issues
 
@@ -59,4 +62,7 @@ This column contains issues that were already implemented or closed. If an issue
 * To integrate changes into `master`, the maintainer must creating a new release from `develop` and then integrate it into `master`
 * Due to urgency, Hotfixes can be integrate into `master` without going into `develop`, but they need to be integrate into `develop` later.
 
-![Git Workflow](static/img/git-workflow.png)
+![Git Workflow](https://raw.githubusercontent.com/my5G/template/main/static/img/git-workflow.png)
+
+
+You can also refer to the [Contributing Guidelines for community members](https://raw.githubusercontent.com/my5G/template/CONTRIBUTING.md).
